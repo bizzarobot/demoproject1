@@ -21,7 +21,7 @@ namespace demoproject1
                 return;
             }
 
-            Application.Run(new Form1());
+            Application.Run(new LoginForm());
         }
     }
 }

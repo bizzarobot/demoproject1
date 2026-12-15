@@ -107,7 +107,7 @@
             lblSubtitle.Size = new Size(216, 17);
             lblSubtitle.TabIndex = 2;
             lblSubtitle.Text = "Enter your username and password";
-            lblSubtitle.Click += lblSubtitle_Click;
+            
             // 
             // label1
             // 
